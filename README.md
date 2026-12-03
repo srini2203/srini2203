@@ -4,7 +4,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://srinivasanv.netlify.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Cloud+%26+DevOps+Engineer+%7C+AWS+Certified+Solutions+Architect;Building+Prompt-Injection+Resistant+AI+Agents+(AgentShield);Automating+Multi-AZ+AWS+Infrastructure+with+Terraform" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI+%26+DevOps+Engineer+%7C+AWS+Certified+Solutions+Architect;Building+Prompt-Injection+Resistant+AI+Agents+(AgentShield);Automating+Multi-AZ+AWS+Infrastructure+with+Terraform" alt="Typing SVG" />
 </a>
 
 <br/>
