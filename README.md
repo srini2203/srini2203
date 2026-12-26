@@ -4,7 +4,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://srinivasanv.netlify.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI+%26+DevOps+Engineer+%7C+AWS+Certified+Solutions+Architect;Building+Prompt-Injection+Resistant+AI+Agents+(AgentShield);Automating+Multi-AZ+AWS+Infrastructure+with+Terraform" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=AI+%26+DevOps+Engineer+%7C+AWS+Certified+Solutions+Architect;Building+Security-Focused+AI+Agent+Platforms;Automating+Multi-AZ+AWS+Infrastructure+with+Terraform" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -43,7 +43,7 @@
     <td width="65%" valign="top">
       <p>I'm a <strong>Cloud & DevOps Engineer</strong> and <strong>AWS Certified Solutions Architect</strong> who builds secure, production-style cloud infrastructure and AI agents that operate safely on top of it.</p>
       <ul>
-        <li>🔭 <strong>Currently building:</strong> <a href="https://github.com/srini2203/AgentShield">AgentShield</a> — a guardrailed AI incident-investigation agent that resists prompt injections hidden inside logs.</li>
+        <li>🔭 <strong>Currently building:</strong> <a href="https://github.com/srini2203/Enterprise-AI-Agent-Platform">Enterprise AI Agent Platform</a> — a security-focused platform with an incident-investigation agent and a model gateway.</li>
         <li>🧠 <strong>B.Tech in Computer Science & Engineering</strong> — SASTRA Deemed University (Graduated, Class of 2026).</li>
         <li>🏗️ <strong>Deep in:</strong> Multi-AZ AWS architectures (Terraform), container sandboxing (Docker), and LLMOps safety pipelines.</li>
         <li>💬 <strong>Ask me about:</strong> AWS security architecture, LangGraph + MCP agents, or prompt-injection defense.</li>
@@ -65,16 +65,17 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/srini2203/AgentShield">AgentShield</a> — Secure AI Incident Investigation Agent</h4>
-      <p>Prevents malicious instructions hidden in application logs from hijacking an AI ops agent. Uses read-only MCP diagnostic tools, Pydantic validation, single-use 5-minute human approval tokens, and a hardened Docker sandbox.</p>
-      <p><strong>Proof Points:</strong> 24/24 accurate root-cause diagnoses · 0/30 prompt-injection attacks succeeded with defenses ON.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>MCP</code> <code>Gemini API</code> <code>Docker</code> <code>Streamlit</code></p>
+      <h4>🛡️ <a href="https://github.com/srini2203/Enterprise-AI-Agent-Platform">Enterprise AI Agent Platform</a></h4>
+      <p>Security-focused AI infrastructure with a model gateway, LangGraph incident investigations, read-only MCP tools, and PostgreSQL with pgvector. Hosted remediation is disabled.</p>
+      <p><strong>Verified:</strong> 102 tests passed · 15/15 deterministic evaluations · authenticated Gemini gateway and hosted investigation smoke tests. Paired injection evaluation recorded 1/30 successes with defenses off and 0/30 with defenses on.</p>
+      <p><a href="https://srini2203.github.io/Enterprise-AI-Agent-Platform/">Public evaluation replay</a> · <a href="https://agentshield-gateway.onrender.com/docs">Gateway API docs</a> · <a href="https://github.com/srini2203/Enterprise-AI-Agent-Platform/actions">CI</a></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>MCP</code> <code>Gemini API</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Docker</code> <code>Render</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>☁️ Three-Tier Secure AWS Architecture</h4>
-      <p>Production-style multi-AZ AWS infrastructure provisioned end-to-end with Terraform (ALB, EC2 Auto Scaling in private subnets, RDS Multi-AZ) paired with an event-driven Amazon Bedrock incident investigator and human approval gates.</p>
+      <h4>☁️ <a href="https://github.com/srini2203/Three-Tier-Secure-HA-AWS">Three-Tier Secure AWS Architecture</a></h4>
+      <p>Terraform configuration for a multi-AZ AWS architecture with ALB, EC2 Auto Scaling and RDS Multi-AZ. Terraform validation is documented; live deployment has not been performed for this repository.</p>
       <p><strong>Security Controls:</strong> Zero-SSH via SSM Session Manager · IMDSv2 · Secrets Manager · Least-Privilege IAM.</p>
-      <p><code>Terraform</code> <code>AWS VPC</code> <code>EC2 ASG</code> <code>RDS Multi-AZ</code> <code>Bedrock</code> <code>Lambda</code> <code>GitHub Actions</code></p>
+      <p><code>Terraform</code> <code>AWS VPC</code> <code>EC2 ASG</code> <code>RDS Multi-AZ</code> <code>SSM</code></p>
     </td>
   </tr>
 </table>
